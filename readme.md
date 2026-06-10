@@ -2,4 +2,4 @@ line01
 line02
 line03
 line04_from_b1
-line04_from_master
+line04_from_masterline05_from_clone
